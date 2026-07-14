@@ -1,0 +1,4 @@
+interface:
+  display_name: "Use WSL Bash"
+  short_description: "Run Codex commands reliably through native WSL bash"
+  default_prompt: "Use $use-wsl-bash to run shell work through WSL bash instead of PowerShell."

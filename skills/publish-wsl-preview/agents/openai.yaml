@@ -1,0 +1,4 @@
+interface:
+  display_name: "Publish WSL Preview"
+  short_description: "Show WSL artifacts in Windows Codex Desktop"
+  default_prompt: "Use $publish-wsl-preview to display this WSL image or PDF in Codex Desktop."

@@ -1,0 +1,9 @@
+tmp/
+*.tmp
+Thumbs.db
+.DS_Store
+
+# Local manual-test artifacts
+/view1.png
+/view2.png
+/1706.03762v7.pdf
